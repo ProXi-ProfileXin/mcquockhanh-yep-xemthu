@@ -1,0 +1,6 @@
+/* ProXi - Profile Xịn: ghi công + logo chân trang */
+.proxi-credit{display:inline-flex;align-items:center;gap:12px;line-height:1.35;text-decoration:none;color:inherit;font-size:14px;text-align:left}
+.proxi-credit img{height:64px;width:auto;flex:none;display:block}
+.proxi-credit b{display:block;font-weight:700;letter-spacing:.01em;color:#f2991a}
+.proxi-credit-wrap{display:flex;justify-content:center;padding:18px 16px 22px;text-transform:none;letter-spacing:normal}
+@media (max-width:760px){.proxi-credit img{height:56px}}
